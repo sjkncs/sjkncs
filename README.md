@@ -72,12 +72,12 @@ Scientific Python: `pandas` · `NumPy` · `scikit-learn` · `GIS` &nbsp; Automat
 
 <!-- activity:start -->
 
-Snapshot / 快照：**2026-12-09 UTC** · 每日尝试同步。
+Snapshot / 快照：**2026-12-10 UTC** · 每日尝试同步。
 
 Recent pushes / 最近推送：
 
+- [my-hexo-blog](https://github.com/sjkncs/my-hexo-blog) · 2026-12-09
 - [antigravity-prism-gateway-launcher](https://github.com/sjkncs/antigravity-prism-gateway-launcher) · 2026-12-09
-- [my-hexo-blog](https://github.com/sjkncs/my-hexo-blog) · 2026-12-08
 - [niulai-powerbi-toolkit](https://github.com/sjkncs/niulai-powerbi-toolkit) · 2026-12-08
 
 <details>
@@ -90,7 +90,7 @@ Recent pushes / 最近推送：
 | Forks / 分叉仓库 | 117 |
 | Stars on non-fork repositories / 非 fork 仓库获星总数 | 146 |
 
-Primary language by repository / 非 fork 仓库主语言计数：Python: 53; TypeScript: 22; JavaScript: 6; HTML: 4; PowerShell: 4; TeX: 3; C: 2; Jupyter Notebook: 1; VHDL: 1; Vue: 1。
+Primary language by repository / 非 fork 仓库主语言计数：Python: 54; TypeScript: 22; JavaScript: 6; HTML: 4; PowerShell: 3; TeX: 3; C: 2; Jupyter Notebook: 1; VHDL: 1; Vue: 1。
 No primary language reported / 未报告主语言：16。
 
 Language counts describe repositories, not code-byte percentages or proficiency. Non-fork does not establish original authorship. / 主语言计数不是代码占比或熟练度，非 fork 也不代表全部原创。
