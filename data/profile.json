@@ -1,15 +1,15 @@
 {
   "owner": "sjkncs",
-  "collected_on": "2026-12-17",
+  "collected_on": "2026-12-18",
   "source": "https://api.github.com/users/sjkncs",
   "repositories_source": "https://api.github.com/users/sjkncs/repos?type=owner",
-  "public_repositories": 230,
-  "nonfork_repositories": 113,
+  "public_repositories": 231,
+  "nonfork_repositories": 114,
   "forks": 117,
   "nonfork_stars": 147,
   "without_primary_language": 16,
   "primary_languages": {
-    "Python": 54,
+    "Python": 55,
     "TypeScript": 22,
     "JavaScript": 6,
     "HTML": 4,
@@ -22,9 +22,14 @@
   },
   "recent_pushes": [
     {
+      "name": "xqc-poteto-ai-archive",
+      "url": "https://github.com/sjkncs/xqc-poteto-ai-archive",
+      "pushed_on": "2026-12-17"
+    },
+    {
       "name": "my-hexo-blog",
       "url": "https://github.com/sjkncs/my-hexo-blog",
-      "pushed_on": "2026-12-16"
+      "pushed_on": "2026-12-17"
     },
     {
       "name": "antigravity-prism-gateway-launcher",
@@ -40,11 +45,6 @@
       "name": "claude-gateway-private-kit",
       "url": "https://github.com/sjkncs/claude-gateway-private-kit",
       "pushed_on": "2026-11-27"
-    },
-    {
-      "name": "bili-toolkit",
-      "url": "https://github.com/sjkncs/bili-toolkit",
-      "pushed_on": "2026-11-26"
     }
   ],
   "featured_repositories": [
