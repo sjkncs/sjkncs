@@ -12,7 +12,7 @@
 
 I'm **Yangting SONG**, at **Harbin Institute of Technology (Shenzhen)**. I build AI agents and research tools, and explore mathematical modeling and urban spatial data.
 
-我是 **sjkncs**，来自**哈尔滨工业大学（深圳）**。把 AI 工程、科研工作流与城市空间数据连接起来，关注方法如何落到可运行的工具中。
+我是 **sjkncs****。把 AI 工程、科研工作流与城市空间数据连接起来，关注方法如何落到可运行的工具中。
 
 ## Selected Work / 代表项目
 
