@@ -76,21 +76,21 @@ Snapshot / 快照：**2027-01-02 UTC** · 每日尝试同步。
 
 Recent pushes / 最近推送：
 
-- [my-hexo-blog](https://github.com/sjkncs/my-hexo-blog) · 2027-01-01
-- [xqc-poteto-ai-archive](https://github.com/sjkncs/xqc-poteto-ai-archive) · 2026-12-19
-- [antigravity-prism-gateway-launcher](https://github.com/sjkncs/antigravity-prism-gateway-launcher) · 2026-12-09
+- [agent-windows-kit](https://github.com/sjkncs/agent-windows-kit) · 2027-01-02
+- [ijcai-2027-budgeted-search](https://github.com/sjkncs/ijcai-2027-budgeted-search) · 2027-01-02
+- [my-hexo-blog](https://github.com/sjkncs/my-hexo-blog) · 2027-01-02
 
 <details>
 <summary>Full data & methodology / 完整数据与统计口径</summary>
 
 | Metric / 指标 | Value / 数值 |
 | :--- | ---: |
-| Public repositories / 公开仓库（含 fork） | 231 |
-| Non-fork repositories / 非 fork 仓库 | 114 |
+| Public repositories / 公开仓库（含 fork） | 233 |
+| Non-fork repositories / 非 fork 仓库 | 116 |
 | Forks / 分叉仓库 | 117 |
-| Stars on non-fork repositories / 非 fork 仓库获星总数 | 152 |
+| Stars on non-fork repositories / 非 fork 仓库获星总数 | 153 |
 
-Primary language by repository / 非 fork 仓库主语言计数：Python: 55; TypeScript: 22; JavaScript: 6; HTML: 4; PowerShell: 3; TeX: 3; C: 2; Jupyter Notebook: 1; VHDL: 1; Vue: 1。
+Primary language by repository / 非 fork 仓库主语言计数：Python: 56; TypeScript: 22; JavaScript: 6; HTML: 4; PowerShell: 4; TeX: 3; C: 2; Jupyter Notebook: 1; VHDL: 1; Vue: 1。
 No primary language reported / 未报告主语言：16。
 
 Language counts describe repositories, not code-byte percentages or proficiency. Non-fork does not establish original authorship. / 主语言计数不是代码占比或熟练度，非 fork 也不代表全部原创。
